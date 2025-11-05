@@ -1,0 +1,114 @@
+.form h1{
+  margin-bottom: 20px;
+  font-size: 2.4em;
+  text-align: center;
+}
+.form{
+  
+  display: flex;
+  flex-direction: column;
+  gap: 1.8em;
+  width: 300px;
+  margin : 50px  500px;
+  }
+  .lolo{
+font-size: 2.2em;
+  
+    margin:20px 30px ;
+  }
+  p{
+    font-size: 1.2em;
+    color: red;
+    margin-top: 10px;
+    margin-left: 30px;
+  }
+
+.formdata{
+   font-size: 1.2em;
+    
+  list-style: none;
+   display: flex;
+  flex-direction: row;
+ gap: 2em;
+  width: 400px;
+margin: 30px 15px;
+/* grid acts an container into an. grid items */
+/* if we want to make 4 columns we use repeat(4,1fr) */
+/* 4 equal width coloumn */
+/* and move the remaining into an another row*/
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+}
+
+
+button[type="submit"] {
+   background-color:black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+button:hover[type="submit"] {
+  background-color:rgb(143, 240, 240);
+  color: black;
+}
+
+
+
+input, textarea {
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+select {
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  background-color: white;
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+h1{
+  text-align: center;
+
+}
+.zero{
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-family: Arial, sans-serif;
+
+}
+.one, .two, .three, .four{
+  margin: 20px 10px;
+  text-align: center;
+  font-size: 1.1em;
+  font-family: Arial, sans-serif;
+
+}
+.role{
+  border:none;
+  color:white;
+  padding: 10px 20px;
+  margin: 18px 30px;
+
+  text-align: center;
+  align-items: baseline;
+  border-radius: 15px;
+  font-size: 1.2em;
+  cursor: default;
+   font-family: Arial, sans-serif;
+}
+.role:hover{
+  opacity: 0.8; 
+}
+
+
+
+ 
